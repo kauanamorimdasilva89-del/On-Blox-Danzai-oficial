@@ -2,7 +2,7 @@
 *{box-sizing:border-box}
 :root{--red:#f10d16;--red-dark:#8d1017;--red-deep:#530d12;--ink:#101114;--bg:#242529;--panel:#303238;--panel2:#3a3c42;--line:#555861;--white:#f8f8f8;--muted:#bfc1c8;--gold:#ffc84a}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--white);font-family:'Rajdhani',Arial,sans-serif;font-size:18px;line-height:1.45;background-image:linear-gradient(180deg,rgba(15,15,18,.86),rgba(25,26,30,.97) 420px),url('../images/danzai-arena.jpg');background-size:cover;background-position:center top;background-attachment:fixed}
+body{margin:0;background:var(--bg);color:var(--white);font-family:'Rajdhani',Arial,sans-serif;font-size:18px;line-height:1.45;background-image:linear-gradient(180deg,rgba(15,15,18,.86),rgba(25,26,30,.97) 420px),url('danzai-arena.jpg');background-size:cover;background-position:center top;background-attachment:fixed}
 a{color:inherit}
 .site-header{position:relative;z-index:5;background:var(--ink);color:white;border-bottom:5px solid var(--red);min-height:100px;display:flex;align-items:center;justify-content:space-between;padding:16px max(22px,calc((100% - 1120px)/2));gap:22px;box-shadow:0 8px 24px #0007}
 .brand{text-decoration:none;font-family:'Press Start 2P',monospace;font-size:clamp(20px,3.8vw,35px);letter-spacing:-2px;color:white;line-height:1.3;text-shadow:3px 3px 0 #000}.brand span{color:var(--red);text-shadow:3px 3px 0 #39070a}
@@ -11,7 +11,7 @@ a{color:inherit}
 .main-nav a:hover,.main-nav a.active{background:var(--red);color:white;text-shadow:1px 2px #64080d}
 .menu-toggle{display:none;border:2px solid #ff5056;background:var(--red-dark);color:white;padding:10px 13px;font-size:22px;cursor:pointer}
 main{max-width:1120px;margin:auto;padding:40px 22px 70px}
-.hero{position:relative;min-height:390px;background:linear-gradient(100deg,#151619ee 0%,#27282ce8 58%,#741017d9 100%),url('../images/danzai-arena.jpg') center/cover;border:1px solid #555;border-bottom:7px solid var(--red);padding:48px 5%;display:flex;align-items:center;justify-content:space-between;gap:25px;overflow:hidden;box-shadow:0 14px 35px #0006}
+.hero{position:relative;min-height:390px;background:linear-gradient(100deg,#151619ee 0%,#27282ce8 58%,#741017d9 100%),url('danzai-arena.jpg') center/cover;border:1px solid #555;border-bottom:7px solid var(--red);padding:48px 5%;display:flex;align-items:center;justify-content:space-between;gap:25px;overflow:hidden;box-shadow:0 14px 35px #0006}
 .hero-copy{max-width:620px}.eyebrow{font-size:14px;font-weight:700;letter-spacing:2.5px;color:#ff777c;margin:0 0 14px;text-transform:uppercase}
 .hero h1,.page-main h1{font-family:'Press Start 2P',monospace;font-weight:400;letter-spacing:-2px;font-size:clamp(28px,5.5vw,54px);line-height:1.35;margin:0 0 20px;text-shadow:4px 4px 0 #000}
 .hero-lead{font-size:22px;color:#e4e4e8;max-width:530px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
@@ -24,7 +24,7 @@ main{max-width:1120px;margin:auto;padding:40px 22px 70px}
 .feature-card{display:block;background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-top:4px solid var(--red);padding:24px;text-decoration:none;min-height:195px;transition:transform .18s,border-color .18s,box-shadow .18s}
 .feature-card:hover{transform:translateY(-5px);border-color:#ef777b;box-shadow:0 12px 25px #0005}.feature-icon{font-size:30px;color:#ff454d}
 .feature-card h3{font-size:24px;margin:12px 0 5px}.feature-card p{color:#d1d2d6;font-size:17px;margin:0 0 18px}.card-link,.text-link{color:#ff777c;font-size:14px;font-weight:700;letter-spacing:.8px;text-decoration:none}
-.latest{background:linear-gradient(100deg,#303238f5,#481116f2),url('../images/danzai-arena.jpg') center/cover;border:1px solid #555;border-left:5px solid var(--red);padding:28px 30px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+.latest{background:linear-gradient(100deg,#303238f5,#481116f2),url('danzai-arena.jpg') center/cover;border:1px solid #555;border-left:5px solid var(--red);padding:28px 30px;display:flex;justify-content:space-between;align-items:center;gap:25px}
 .latest p:not(.eyebrow){color:#ddd;max-width:600px}.latest-score{display:flex;align-items:center;gap:13px;background:#17181b;padding:18px 22px;font-weight:700;border:1px solid #555}.latest-score b{font-size:13px;color:#ff777c}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.stats div{background:var(--panel);border:1px solid var(--line);border-bottom:3px solid var(--red);padding:18px;text-align:center;display:flex;flex-direction:column}.stats strong{font-family:'Press Start 2P',monospace;font-size:clamp(18px,3vw,30px);color:#ff454d}.stats span{font-size:15px;color:#ddd}
 .page-main h1{font-size:clamp(23px,4.5vw,42px)}.page-intro{color:#dedfe3;margin:0 0 28px;font-size:20px}
