@@ -1,0 +1,20 @@
+ON BLOX — SITE INICIAL
+=====================
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta ON_BLOX_site.
+3. Abra index.html no navegador.
+4. Use o menu para navegar entre Início, Lutas, Sobre e Ranking.
+
+Tecnologias:
+- HTML para a estrutura.
+- CSS para o visual responsivo.
+- JavaScript para o menu e os filtros do histórico.
+
+Observações:
+- O ranking e o histórico usam os sete resultados digitados pelo organizador nesta conversa.
+- Os dois confrontos adicionais mencionados ainda não foram incluídos, pois seus resultados não foram informados por escrito.
+- Não foram inventadas datas nem placares.
+- A página Sobre contém um texto inicial provisório, a ser ajustado com a descrição oficial da DANZAI.
+- O projeto ainda não tem banco de dados nem painel de administração. Os resultados estão escritos diretamente no HTML.
